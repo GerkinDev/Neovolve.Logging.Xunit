@@ -4,6 +4,7 @@
 		<TargetFrameworks>net472;net8.0;net9.0</TargetFrameworks>
 		<IsPackable>true</IsPackable>
 		<GenerateDocumentationFile>False</GenerateDocumentationFile>
+		<NoWarn>$(NoWarn);NU1510</NoWarn>
 	</PropertyGroup>
 
 	<PropertyGroup Condition="'$(Configuration)'=='Release'">
